@@ -28,3 +28,5 @@ Research and summarize two medical imaging datasets (e.g., from NIH or Kaggle) f
 * Data Type: (e.g., X-ray, CT, MRI, Ultrasound).
 * Scale: Number of images and available classes/labels.
 * Analysis: Note any dataset imbalance or challenges like noise and annotation quality.
+
+Find it [here!](https://github.com/healthcare-ai-vision/2176_WiDS-25_AI-in-Healthcare/tree/4031de01a0bbc434e00f8fd2c66d44378b1491ca/Week%202)
