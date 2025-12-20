@@ -9,3 +9,5 @@
 ### Assignment : 
 - Write 5 interesting points you learned from the lectures
 - Do a brief research on types of healthcare reports and write about medical imaging reports
+
+Find it [here!](https://github.com/healthcare-ai-vision/2176_WiDS-25_AI-in-Healthcare/tree/4031de01a0bbc434e00f8fd2c66d44378b1491ca/Week%201)
