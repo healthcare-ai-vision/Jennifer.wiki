@@ -1,6 +1,4 @@
-# 🏥 Welcome to the 2176_WiDS-25_AI-in-Healthcare Wiki!
-
-Hey there!
+_Hey there!_
 
 I am Jennifer Esbel Mary, a Sophomore at IIT Bombay pursuing a B.S. in Engineering Sciences within the Centre for Liberal Education. I am a highly motivated student researcher specializing in the intersection of AI, Neuroscience, and Healthcare Informatics.
 
