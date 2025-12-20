@@ -1,9 +1,3 @@
-# WiDS-25 : AI-in-Healthcare
-
-> Author : Jennifer Esbel Mary(24B2176)
-
-Documenting my learning and work in the Winter in Data Science Project 2025 under AI in Healthcare.
-
 ## Week 1 : Fundamentals of Digital Image Processing
 ### Reading Material and Lectures: 
 - [Lumenci – A Beginner’s Guide (up to Traditional Image Processing Algorithms)](https://lumenci.com/blogs/digital-image-processing-a-beginners-guide/)
