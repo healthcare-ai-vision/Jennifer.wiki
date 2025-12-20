@@ -1,0 +1,1 @@
+Find it [here!](https://github.com/healthcare-ai-vision/2176_WiDS-25_AI-in-Healthcare/blob/0e63093ed3b74e22c0022a6741da5dde33d9e17f/Week%201/Week%201%20Assignment.pdf)
