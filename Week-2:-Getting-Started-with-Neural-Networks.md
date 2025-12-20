@@ -1,4 +1,3 @@
-## Week 2: Getting Started with Neural Networks
 ### Reading Material and Lectures
 This week focuses on the transition from traditional image processing to deep learning, specifically how neural networks learn to interpret complex data like medical images.
 
