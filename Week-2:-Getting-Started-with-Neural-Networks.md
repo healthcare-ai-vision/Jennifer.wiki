@@ -1,4 +1,4 @@
-### Reading Material and Lectures
+## Reading Material and Lectures
 This week focuses on the transition from traditional image processing to deep learning, specifically how neural networks learn to interpret complex data like medical images.
 
 * [But what is a neural network?](https://www.youtube.com/watch?v=aircAruvnKk) – Introduces the structure of a neural network, including neurons, layers (input, hidden, output), weights, and biases.
@@ -6,7 +6,7 @@ This week focuses on the transition from traditional image processing to deep le
 * [Backpropagation, intuitively](https://www.youtube.com/watch?v=Ilg3gGewQ5U) – A deep dive into the algorithm that calculates how weights and biases should be adjusted to reduce error.
 * [Convolutional Neural Networks (CNNs)](https://www.youtube.com/watch?v=oGpzWAlP5p0) – Explains specialized architectures designed for grid-like data (images) that use convolution operations to learn spatial features like edges and textures.
 
-### Key Concepts Learned
+## Key Concepts Learned
 1. Foundations of Deep Learning: Geoffrey Hinton is widely regarded as the father of deep learning. His work on backpropagation and representation learning is the bedrock of modern AI systems used in vision and language.
 2. The "Black Box" Nature: Deep learning models function like black boxes, autonomously extracting knowledge from unstructured data (like images and text) without needing manual human intervention for feature engineering.
 3. Neural Network Structure: A basic network consists of an input layer (e.g., pixel values), hidden layers for processing, and an output layer for classification. In the MNIST example, 784 input neurons (28x28 pixels) map to 10 output neurons representing digits 0–9.
