@@ -26,7 +26,6 @@ This module bridged the gap between theoretical architecture and clinical applic
     * Potential imbalances or architectural challenges.
 * **Model Training:** * Implement a classification model using YOLOv8 or YOLOv11 via the **[Ultralytics framework](https://github.com/ultralytics/ultralytics)**.
     * Execute training on Kaggle or Google Colab using available GPU acceleration.
-* **Implementation Reference:** Consult **[sample classification code](https://docs.ultralytics.com/tasks/classify/)** for notebook configuration and training logic.
 
 
 
