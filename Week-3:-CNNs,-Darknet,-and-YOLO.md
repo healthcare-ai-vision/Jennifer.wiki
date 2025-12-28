@@ -24,7 +24,7 @@ This module bridged the gap between theoretical architecture and clinical applic
     * Type of images and number of samples.
     * Class definitions and dataset splits.
     * Potential imbalances or architectural challenges.
-* **Model Training:** * Implement a classification model using YOLOv8 or YOLOv11 via the **[Ultralytics framework](https://github.com/ultralytics/ultralytics)**.
+* **Model Training:** Implement a classification model using YOLOv8 or YOLOv11 via the **[Ultralytics framework](https://github.com/ultralytics/ultralytics)**.
     * Execute training on Kaggle or Google Colab using available GPU acceleration.
 
 
