@@ -9,7 +9,7 @@ The curriculum focused on the transition from foundational neural networks to mo
 ## Key Concepts Learned
 This module bridged the gap between theoretical architecture and clinical application in healthcare informatics.
 ### Data Management with Roboflow
-* **Platform Utility:** Used [Roboflow](https://app.roboflow.com/) for dataset exploration, preprocessing, and managing the skin lesion image library.
+* **Platform Utility:** Used [**Roboflow**](https://app.roboflow.com/) for dataset exploration, preprocessing, and managing the skin lesion image library.
 
 ### CNN Architectures & Evolution
 * **Attention Mechanisms:** Studied the **[C2PSA (Channel-to-Pixel Self-Attention)](https://docs.ultralytics.com/reference/nn/modules/block/#ultralytics.nn.modules.block.C2PSA)** module in YOLO11, which captures global dependencies crucial for identifying irregular borders in lesions.
