@@ -14,7 +14,7 @@ This module focuses on applying computer vision to a real-world clinical problem
 
 **U-Net Architecture:** The industry standard for biomedical segmentation. It uses an Encoder (to capture context) and a Decoder (to enable precise localization) connected by skip connections to preserve spatial details of small objects.
 
-**Handling Class Imbalance: ** Lymphocytes occupy a tiny fraction of the total image pixels (the "Small Object Dilemma"). Standard loss functions fail here; we utilize Focal Loss (focuses on hard examples) combined with Dice Loss (optimizes overlap) to solve this.
+**Handling Class Imbalance:** Lymphocytes occupy a tiny fraction of the total image pixels (the "Small Object Dilemma"). Standard loss functions fail here; we utilize Focal Loss (focuses on hard examples) combined with Dice Loss (optimizes overlap) to solve this.
 
 **Stain Invariance:** Histopathology slides vary significantly in color due to lab protocols. Heavy data augmentation (RGB Shift, Color Jitter) is essential to force the model to learn morphology rather than color intensity.
 
